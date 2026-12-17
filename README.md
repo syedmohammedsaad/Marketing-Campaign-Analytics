@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Customer demographics, spending patterns, campaign response and predictive analysis.  
+> **Core stack:** Python · SQL · Excel · Power BI · scikit-learn  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # 📊 Marketing Campaign Analytics & Conversion Prediction
 
 An end-to-end Data Analytics and Machine Learning project that analyzes customer marketing campaign data to identify customer behavior, spending patterns, and predict campaign responses. The project integrates SQL, Python, Excel, Power BI, and Machine Learning to generate business insights and predictive analytics.
